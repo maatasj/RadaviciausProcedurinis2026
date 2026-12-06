@@ -1,3 +1,4 @@
+main
 *.out
 *.o
 *.app
@@ -14,3 +15,4 @@ build/
 *.o
 *.out
 .DS_Store
+*.bin
