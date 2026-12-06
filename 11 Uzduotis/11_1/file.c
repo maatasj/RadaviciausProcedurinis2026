@@ -2,6 +2,7 @@
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
+
 void saveToFile(const char *fileName, int arraySize, int array[]) {
   if (fileName == NULL || arraySize < 0 || (array == NULL && arraySize > 0)) {
     return;
