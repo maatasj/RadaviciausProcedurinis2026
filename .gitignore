@@ -10,7 +10,7 @@ build/
 
 # Ignore Windows executables explicitly
 *.exe
-
+Minesweeper/
 # Ignore object files if your compiler generates them
 *.o
 *.out
